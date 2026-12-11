@@ -210,7 +210,7 @@ android_system_image {
         "preinstalled-packages-platform-telephony-system-ext.xml",
 
         // handheld_product
-        "Calendar",
+        "Etar",
         "Contacts",
         "DeskClock",
         "Gallery2",
